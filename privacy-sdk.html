@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>知养 第三方 SDK 目录</title>
+<style>
+  body { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px;
+         font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         color: #1f2329; line-height: 1.8; font-size: 16px; }
+  h1 { font-size: 22px; margin: 8px 0 4px; }
+  h2 { font-size: 17px; margin: 28px 0 8px; }
+  p { margin: 8px 0; }
+  a { color: #2b6cb0; }
+  .meta { color: #86909c; font-size: 14px; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+<h1>第三方 SDK 目录</h1>
+<p class="meta">更新日期：2026 年 12 月 30 日。本目录说明「知养」客户端第三方组件的信息处理情况；服务端接收方及数据范围见<a href="privacy.html">《隐私政策》</a>第三节。</p>
+<h2>客户端组件与系统能力</h2>
+<p>本应用未嵌入统计、远程推送、广告或崩溃上报 SDK。本地提醒通过 flutter_local_notifications 调用系统通知能力，permission_handler 用于通知权限状态与设置跳转，timezone 用于排期时间换算；相关提醒设置在设备内处理，这些组件不向其开发者发送健康数据。通知权限及关闭方式见<a href="privacy.html">《隐私政策》</a>第三节。</p>
+<p>内购通过 in_app_purchase / in_app_purchase_storekit 调用 Apple StoreKit，交易与订阅信息由 Apple 及本应用后端处理；CloudBase 身份认证、阿里云短信认证与 DeepSeek 生成服务通过网络接口调用，未嵌入相应客户端 SDK。生成个性化体质解读时，经您单独同意，年龄、性别和问卷作答发送至本应用后台并提供给 DeepSeek；游客解读保存在本机，经您确认认领测评时随测评一并上传至本应用后台保存并清除本机副本。接收方、信息种类与用途以<a href="privacy.html">《隐私政策》</a>为准；组件或信息处理范围发生变化时同步更新告知。</p>
+</body>
+</html>
