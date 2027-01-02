@@ -13,13 +13,16 @@
   p { margin: 8px 0; }
   a { color: #2b6cb0; }
   .meta { color: #86909c; font-size: 14px; margin-bottom: 24px; }
+  .site-footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e5e6eb;
+                 color: #86909c; font-size: 13px; }
 </style>
 </head>
 <body>
 <h1>第三方 SDK 目录</h1>
 <p class="meta">更新日期：2026 年 12 月 30 日。本目录说明「知养」客户端第三方组件的信息处理情况；服务端接收方及数据范围见<a href="privacy.html">《隐私政策》</a>第三节。</p>
 <h2>客户端组件与系统能力</h2>
-<p>本应用未嵌入统计、远程推送、广告或崩溃上报 SDK。本地提醒通过 flutter_local_notifications 调用系统通知能力，permission_handler 用于通知权限状态与设置跳转，timezone 用于排期时间换算；相关提醒设置在设备内处理，这些组件不向其开发者发送健康数据。通知权限及关闭方式见<a href="privacy.html">《隐私政策》</a>第三节。</p>
+<p>本应用未嵌入统计、远程推送、广告或崩溃上报 SDK。端内仅集成调用系统或基础能力的开源组件：flutter_local_notifications、permission_handler 与 timezone 用于本地通知排期与权限状态跳转；flutter_secure_storage 用于设备安全存储；cached_network_image / flutter_cache_manager 用于加载并缓存腾讯云对象存储上的公开计划配图；share_plus、in_app_review、url_launcher 与 package_info_plus 分别用于系统分享、商店评分引导、打开外部链接及读取应用版本与构建号。上述组件均在设备内处理且不向其开发者发送个人或健康数据；通知权限及关闭方式见<a href="privacy.html">《隐私政策》</a>第三节。</p>
 <p>内购通过 in_app_purchase / in_app_purchase_storekit 调用 Apple StoreKit，交易与订阅信息由 Apple 及本应用后端处理；CloudBase 身份认证、阿里云短信认证与 DeepSeek 生成服务通过网络接口调用，未嵌入相应客户端 SDK。生成个性化体质解读时，经您单独同意，年龄、性别和问卷作答发送至本应用后台并提供给 DeepSeek；游客解读保存在本机，经您确认认领测评时随测评一并上传至本应用后台保存并清除本机副本。接收方、信息种类与用途以<a href="privacy.html">《隐私政策》</a>为准；组件或信息处理范围发生变化时同步更新告知。</p>
+<footer class="site-footer">运营主体：杨宗志 · App 备案号：<a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">苏ICP备2026061993号-1A</a></footer>
 </body>
 </html>
